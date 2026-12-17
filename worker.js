@@ -1,4 +1,4 @@
-const cors={"Access-Control-Allow-Origin":"https://ikoryabochkin-code6B12-2838.github.io","Access-Control-Allow-Methods":"GET,POST,OPTIONS","Access-Control-Allow-Headers":"Content-Type,Authorization","Access-Control-Max-Age":"86400"};
+const cors={"Access-Control-Allow-Origin":"https://ikoryabochkin-code6b12-2838.github.io","Access-Control-Allow-Methods":"GET,POST,OPTIONS","Access-Control-Allow-Headers":"Content-Type,Authorization","Access-Control-Max-Age":"86400"};
 const json=(data,status=200)=>new Response(JSON.stringify(data),{status,headers:{"Content-Type":"application/json; charset=utf-8",...cors}});
 const b64=x=>btoa(String.fromCharCode(...new Uint8Array(x)));
 async function digest(s){return [...new Uint8Array(await crypto.subtle.digest("SHA-256",new TextEncoder().encode(s)))].map(x=>x.toString(16).padStart(2,"0")).join("")}
