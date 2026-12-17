@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "pocas-api",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-17",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "pocas-db",
+      "database_id": "2ddd02bf-c4c3-4798-b691-074b9ea48517"
+    }
+  ]
+}
